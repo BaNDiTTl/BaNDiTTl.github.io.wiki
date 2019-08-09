@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title></title>
+	</head>
+	<body>
+		<h1>BiliBili BaNDiTTl の 公告栏</h1>
+		<hr ><!-- 指分割线 -->
+		<p><h3>破碎地牢租赁服&nbsp;&nbsp;&nbsp;&nbsp;招新通告</h3></p><!-- &nbsp;指一个空格 -->
+		<i>2019.8.8著</i>
+		<p><strike>好消息，好消息，辣个蓝人挖坑做服务器了！</strike></p>
+		<p>
+			服务器<b>开荒</b>阶段，招募<b>建筑师、指令员</b>！
+		</p>
+		<p>有意者可以私聊<b>服主</b>，扣扣号<i>2928948904</i></p>
+		<p>李还在等什么，快去审核吧！！！</p>
+		<hr >
+	</body>
+</html>
